@@ -1,12 +1,12 @@
 {
-    "version": "1.6.2",
+    "version": "1.6.3",
     "description": "The PHP Installer for Extensions.",
     "homepage": "https://github.com/php/pie",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/php/pie/releases/download/1.6.2/pie-Windows-X64.exe",
-            "hash": "95e654ea719812d37061fb361217c4222279421a9befd8da24751e28a23f3949"
+            "url": "https://github.com/php/pie/releases/download/1.6.3/pie-Windows-X64.exe",
+            "hash": "45efc51482b7c6935139b52ad51fb2538018b9dd939b81feb9e1871ee8aa3b0e"
         }
     },
     "bin": [
