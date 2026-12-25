@@ -1,12 +1,12 @@
 {
-    "version": "6.1.0",
+    "version": "6.2.0",
     "description": "A modern, lightweight Redis desktop client built with Electron / Webview.",
     "homepage": "https://github.com/hepengju/redis-me",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hepengju/redis-me/releases/download/v6.1.0/RedisME_6.1.0_portable_x64.zip",
-            "hash": "ad6d99fbc90631d9a5f0523cea3d2f09f3ddda49c764376f0671d80738e17367"
+            "url": "https://github.com/hepengju/redis-me/releases/download/v6.2.0/RedisME_6.2.0_portable_x64.zip",
+            "hash": "139994c6cf89c6979d8a9f9007e6a4d36ce2af9bdf787eba61b8225e763d9ab7"
         }
     },
     "bin": "RedisME.exe",
